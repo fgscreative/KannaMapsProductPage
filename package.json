@@ -4,8 +4,8 @@
   "description": "Minimalistic template repository for building rich native TypeScript / JavaScript / jQuery / CSS applications for Webflow",
   "default": "src/index.html",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html --dist-dir ./dist --no-source-maps",
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html --dist-dir ./dist --no-source-maps",
     "check": "tsc --noEmit"
   },
   "author": "Leon B. Barth",
@@ -17,6 +17,8 @@
   },
   "dependencies": {
     "core-js": "^3.29.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "regenerator-runtime": "^0.13.11"
   }
 }
